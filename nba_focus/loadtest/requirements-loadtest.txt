@@ -1,0 +1,8 @@
+# Optional tooling for the 100 QPS load test.
+# The standalone qps_test.py needs none of these (stdlib only).
+
+# Option B: Locust-based load generator
+locust>=2.0
+
+# Recommended for serving the app under load (multi-worker WSGI server)
+gunicorn>=20.0

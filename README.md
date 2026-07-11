@@ -12,3 +12,5 @@
 3. 使用 Websocket 服務，抓取到新的新聞時立即通知前端頁面。
 4. 将本 demo 部署至服务器并可正确运行。
 5. 所實現新聞列表 API 可承受 100 QPS 的壓力測試。
+	 * 新聞列表 API 加入短效快取（見 `nba_focus/nba_focus/api/views.py`）以承受高併發。
+	 * 壓力測試工具與說明見 [`nba_focus/loadtest/`](nba_focus/loadtest/README.md)。
